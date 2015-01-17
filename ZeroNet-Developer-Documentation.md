@@ -1,5 +1,3 @@
-# ZeroNet Developer Documentation
-
 ## Extra features in --debug mode
  - Debug messages appears in console
  - Auto reload the most important source files (UiRequest, UiWebsocket, FileRequest) on modification to prevent restarting (Not works in linux, requires https://code.google.com/p/pyfilesystem/)
