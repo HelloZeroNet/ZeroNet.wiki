@@ -7,7 +7,7 @@
  - http://127.0.01:43110/Console: Spawns an interactive python console (Requires http://werkzeug.pocoo.org/)
 
 
-## Example usage of ZeroFrame API
+## Example usage of [[ZeroFrame API|ZeroFrame-API-reference-documentation]]
  - Start ZeroNet using `zeronet.py --debug` to use automatic js and css merge/compile
  - Copy [ZeroFrame.coffee](https://github.com/HelloZeroNet/ZeroHello/blob/master/js/lib/ZeroFrame.coffee) to your site's js directory
  - Create a js/MySite.coffee:
