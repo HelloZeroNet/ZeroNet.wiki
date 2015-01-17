@@ -11,7 +11,7 @@
  - Start ZeroNet using `zeronet.py --debug`
  - Copy [ZeroFrame.coffee](https://github.com/HelloZeroNet/ZeroHello/blob/master/js/lib/ZeroFrame.coffee) to your site's js directory
  - Create a js/MySite.coffee:
-```
+```coffee
 class MySite extends ZeroFrame
 	init: ->
 		@log "inited!"
