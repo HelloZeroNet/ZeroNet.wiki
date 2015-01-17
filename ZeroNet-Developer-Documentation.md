@@ -8,7 +8,7 @@
 
 
 ## Example usage of ZeroFrame API
- - Start ZeroNet using `zeronet.py --debug`
+ - Start ZeroNet using `zeronet.py --debug` to use automatic js and css merge/compile
  - Copy [ZeroFrame.coffee](https://github.com/HelloZeroNet/ZeroHello/blob/master/js/lib/ZeroFrame.coffee) to your site's js directory
  - Create a js/MySite.coffee:
 ```coffee
