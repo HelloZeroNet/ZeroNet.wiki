@@ -4,7 +4,7 @@
  - On `all.css` request in a `own: true` site: Merge all css file in directory, auto vendor prefix browser specific features
  - On `all.js` request in a `own: true` site: Merge all js file in directory, convert .coffee to .js if compiler is present (bundled for windows)
  - http://127.0.01:43110/Debug: Traceback and interactive python console at last error position using the wonderful werkzeug debugger. (Requires http://werkzeug.pocoo.org/)
- - http://localhost:43110/Console: Spawns an interactive python console (Requires http://werkzeug.pocoo.org/)
+ - http://127.0.01:43110/Console: Spawns an interactive python console (Requires http://werkzeug.pocoo.org/)
 
 
 ## Example usage of ZeroFrame API
