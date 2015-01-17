@@ -1,6 +1,6 @@
 ## Extra features in --debug mode
  - Debug messages appears in console
- - Auto reload the most important source files (UiRequest, UiWebsocket, FileRequest) on modification to prevent restarting (Not works in linux, requires https://code.google.com/p/pyfilesystem/)
+ - Auto reload the most some source files (UiRequest, UiWebsocket, FileRequest) on modification to prevent restarting (Not works in linux, requires https://code.google.com/p/pyfilesystem/)
  - On `all.css` request in a `own: true` site: Merge all css file in directory, auto vendor prefix browser specific features
  - On `all.js` request in a `own: true` site: Merge all js file in directory, compile .coffee file if compiler is present (bundled for windows)
  - http://127.0.01:43110/Debug: Traceback and interactive python console at last error position using the wonderful werkzeug debugger. (Requires http://werkzeug.pocoo.org/)
