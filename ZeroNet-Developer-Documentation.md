@@ -31,8 +31,8 @@ window.my_site = new MySite()
  - Load your site, the coffee script will be auto compiled to js and merged to all.js
 
 
-## Coding standards for modify source code
- - Use tabs instead of spaces
+## Coding standards if you want to modify the source code
+ - Use tabs instead of spaces (tab size: 4)
  - Comments starts with # Capitalized word 
  - Simple is better than complex
  - Premature optimization is the root of all evil
@@ -40,7 +40,7 @@ window.my_site = new MySite()
 ### Naming
  - ClassNames: Capitalized, CamelCased
  - functionNames: starts with lowercase, camelCased
- - variable_name: lowercased, under_scored
+ - variable_names: lowercased, under_scored
 
 ### Variables
  - file_path: File path realtive to working dir (data/17ib6teRqdVgjB698T4cD1zDXKgPqpkrMg/css/all.css)
