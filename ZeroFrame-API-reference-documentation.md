@@ -21,6 +21,14 @@ Example code in [[ZeroNet Developer Documentation]]
  - Parameters:
    - address: Address of site want to update (only current allowed without ADMIN permission)
 
+##### wrapperNotification type message [timeout]
+ - Display a notification
+ - Return: None
+ - Parameters:
+   - type: info, error, done
+   - message: The message you want to display
+   - timeout (optional): Hide display after this interval (milliseconds)
+
 # Admin commands
 (requires ADMIN permission in data/sites.json)
 
