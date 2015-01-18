@@ -19,7 +19,7 @@ Example code in [[ZeroNet Developer Documentation]]
  - Force check and download changed content from other peers
  - Return: None
  - Parameters:
-   - address: Address of site want to update (only current allowed without ADMIN permission)
+   - address: Address of site want to update (only current site allowed without ADMIN permission)
 
 ##### wrapperNotification type message [timeout]
  - Display a notification
