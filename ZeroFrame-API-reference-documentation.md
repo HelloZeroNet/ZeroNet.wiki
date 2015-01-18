@@ -15,7 +15,7 @@ Example code in [[ZeroNet Developer Documentation]]
    * channel: Channel to join
      - siteChanged (joined by default): peers_added, file_started, file_done, file_failed
 
-##### actionSiteUpdate address
+##### siteUpdate address
  - Force check and download changed content from other peers
  - Return: None
  - Parameters:
@@ -41,13 +41,13 @@ Example code in [[ZeroNet Developer Documentation]]
  - Parameters:
    * channel: Channel to join (see channelJoin)
 
-##### actionSitePause address
+##### sitePause address
  - Pause site serving
  - Return: None
  - Parameters:
    - address: Address of site want to pause
 
-##### actionSiteResume address
+##### siteResume address
  - Pause site serving
  - Return: None
  - Parameters:
