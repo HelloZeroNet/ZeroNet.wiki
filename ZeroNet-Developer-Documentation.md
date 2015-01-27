@@ -47,6 +47,7 @@ window.my_site = new MySite()
  - inner_path: File relative to site dir (css/all.css)
  - file_name: all.css
  - file: Python file object
+ - privatekey: Private key for the site (without _)
 
 ### Source files directories and naming
  - One class per file is preferred
