@@ -28,7 +28,7 @@ Example code in [[ZeroNet Developer's Documentation]]
    - privatekey: Private key used for signing
 
 ##### fileWrite inner_path content
- - Write file with content
+ - Write file content (only allowed on own sites)
  - Return: "ok" on success else the error message
  - Parameters:
    - inner_path: File relative to site's dir (eg. data.json)
