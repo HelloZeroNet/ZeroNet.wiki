@@ -1,17 +1,17 @@
 Run the following steps in order:
 
-`sudo apt-get install -y wget python-pip python-gevent python-greenlet tmux ufw python-dev unzip`
-`sudo ufw allow 80 443 43110 15441`
-`sudo ufw enable`
-`mkdir projects`
-`cd projects`
-`wget https://github.com/HelloZeroNet/ZeroNet/archive/master.zip`
-`unzip master.zip`
-`mv ZeroNet-master ZeroNet`
-`cd ZeroNet`
-`sudo pip install -r requirements.txt`
-`tmux new -s zeronet`
-`nano zeronet.conf`
+`sudo apt-get install -y wget python-pip python-gevent python-greenlet tmux ufw python-dev unzip`   
+`sudo ufw allow 80 443 43110 15441`   
+`sudo ufw enable`   
+`mkdir projects`   
+`cd projects`   
+`wget https://github.com/HelloZeroNet/ZeroNet/archive/master.zip`   
+`unzip master.zip`   
+`mv ZeroNet-master ZeroNet`   
+`cd ZeroNet`   
+`sudo pip install -r requirements.txt`   
+`tmux new -s zeronet`   
+`nano zeronet.conf`   
 
 Add the following:
 
