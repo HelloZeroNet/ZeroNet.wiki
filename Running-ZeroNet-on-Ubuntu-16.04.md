@@ -15,9 +15,9 @@ Run the following steps in order:
 
 Add the following:
 
-`[global]`
-`optional_limit = 10%`
-`ui_ip = [your box public ip address]`
+`[global]`   
+`optional_limit = 10%`   
+`ui_ip = [your box public ip address]`   
 
 `python start.py`
 
