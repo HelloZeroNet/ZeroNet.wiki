@@ -6,7 +6,7 @@
 6. 命令行输入 `tar xvpfz master.tar.gz` （解压）
 7. 命令行输入 `tmux new -s zeronet` （开启新的tmux会话）
 8. 命令行输入 `cd ZeroNet-master/plugins` （定位到zeronet的插件文件夹）
-9. 命令行输入 `mv disabled-Bootstrapper Bootstrapper` （开启zero协议的tracker功能）
+9. 命令行输入 `mv disabled-Bootstrapper Bootstrapper` （开启zero协议的tracker功能-可选）
 10. 命令行输入 `mv disabled-UiPassword UiPassword` （开启密码保护功能）
 11. 命令行输入 `cd ..` （返回上一层文件夹）
 12. 命令行输入 `vi zeronet.conf` （创建并编辑配置文件）
