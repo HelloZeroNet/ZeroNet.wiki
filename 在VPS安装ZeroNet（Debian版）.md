@@ -1,26 +1,29 @@
 1. 通过putty等工具以root用户进入vps
-2. 命令行输入 apt-get update
-3. 命令行输入 apt-get install tmux
-4. 命令行输入 apt-get install msgpack-python python-gevent
-5. 命令行输入 wget https://github.com/HelloZeroNet/ZeroNet/archive/master.tar.gz
-6. 命令行输入 tar xvpfz master.tar.gz
-7. 命令行输入 tmux new -s zeronet
-8. 命令行输入 cd ZeroNet-master/plugins
-9. 命令行输入 mv disabled-Bootstrapper Bootstrapper
-10. 命令行输入 cd ..
-11. 命令行输入 vi zeronet.conf
-12. 文件内容写入
+2. 命令行输入 `apt-get update`
+3. 命令行输入 `apt-get install tmux` (安装tmux)
+4. 命令行输入 `apt-get install msgpack-python python-gevent` （安装zeronet所需插件）
+5. 命令行输入 `wget https://github.com/HelloZeroNet/ZeroNet/archive/master.tar.gz` （下载最新的zeronet包）
+6. 命令行输入 `tar xvpfz master.tar.gz` （解压）
+7. 命令行输入 `tmux new -s zeronet` （开启新的tmux会话）
+8. 命令行输入 `cd ZeroNet-master/plugins` （定位到zeronet的插件文件夹）
+9. 命令行输入 `mv disabled-Bootstrapper Bootstrapper` （开启zero协议的tracker功能）
+10. 命令行输入 `mv disabled-UiPassword UiPassword` （开启密码保护功能）
+11. 命令行输入 `cd ..` （返回上一层文件夹）
+12. 命令行输入 `vi zeronet.conf` （创建并编辑配置文件）
+13. 文件内容写入（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
+```
 [global]
-fileserver_port = 25008
-ui_ip = *
-ui_port = port
-ui_host = 
- localIP:port
- subdomain.example.com:port
- 127.0.0.1:port
- localhost:port
- hostname:port
-ui_password = password
-13. 保存zeronet.conf并退出编辑模式
-14. 命令行输入 python2 zeronet.py
-15. 在本地浏览器中打开 http://127.0.0.1:43110/ 
+ fileserver_port = 6666
+ ui_ip = *
+ ui_port = 8888
+ ui_host = 
+  你VPS的公网IP:8888
+  127.0.0.1:8888
+  localhost:8888
+  zero
+ ui_password = woshimima
+```
+14. 保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
+15. 命令行输入 `python2 zeronet.py` 开启zeronet
+16. 在本地浏览器中打开 http://`你VPS的公网IP`:8888 ，进入密码页面，输入`woshimima`后正式进入。
+17. 关闭你的putty等ssh软件就行啦。
