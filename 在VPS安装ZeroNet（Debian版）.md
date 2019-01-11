@@ -13,15 +13,15 @@
 13. 文件内容写入（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
 ```
 [global]
- fileserver_port = 6666
- ui_ip = *
- ui_port = 8888
- ui_host = 
-  你VPS的公网IP:8888
-  127.0.0.1:8888
-  localhost:8888
-  zero
- ui_password = woshimima
+fileserver_port = 6666
+ui_ip = *
+ui_port = 8888
+ui_host = 
+ 你VPS的公网IP:8888
+ 127.0.0.1:8888
+ localhost:8888
+ zero
+ui_password = woshimima
 ```
 14. 保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
 15. 命令行输入 `python2 zeronet.py` 开启zeronet
