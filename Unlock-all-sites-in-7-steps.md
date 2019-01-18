@@ -1,8 +1,8 @@
-1. Enter your Debian system as root user
-2. Make sure your PC or VPS has installed sqlite3 and curl
+1. Enter your Linux system as `root` user
+2. Make sure your PC or VPS has installed `sqlite3` and `curl`
 3. Make sure you have visted the site `1LtvsjbtQ2tY7SCtCZzC4KhErqEK3bXD4n`
 4. run `vi seedall.sh`
-5. write and save (change the `ZERO_DIR`,`ZERO_HOST`,and `HOST_PORT`, if neccessary )
+5. write (press `i` key then copy these flowing content) and save (press `Esc` key then `:wq` then `Enter` key)
 ```
 #!/bin/sh
 
@@ -17,5 +17,7 @@ for SITE in $ALL_SITES; do
     curl -H "Accept: text/html" --silent http://$ZERO_HOST:$HOST_PORT/$SITE > /dev/null
 done
 ```
+(change the `ZERO_DIR`,`ZERO_HOST`,and `HOST_PORT`, if neccessary )
+
 6. run `chmod 777 seedall.sh`
 7. run `./seedall.sh`
