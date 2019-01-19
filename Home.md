@@ -1,1 +1,0 @@
-Read ZeroNet docs at: http://zeronet.readthedocs.org/

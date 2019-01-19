@@ -1,0 +1,1 @@
+Read ZeroNet docs at: https://zeronet.io/docs
