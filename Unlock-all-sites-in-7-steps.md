@@ -1,3 +1,4 @@
+If you care about the security issue, donot test it in your personal PC and run it in a new VPS that donot have your personal information.
 1. Enter your Linux system as `root` user
 2. Make sure your PC or VPS has installed `sqlite3` and `curl`
 3. Make sure you have visted the site `1LtvsjbtQ2tY7SCtCZzC4KhErqEK3bXD4n`
