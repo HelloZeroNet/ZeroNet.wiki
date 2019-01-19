@@ -1,4 +1,4 @@
-以Debian系统举例，其他系统可以安装类似思路来。
+以Debian系统举例，其他系统可以用类似思路来安装。
 1. 通过putty等工具以root用户进入vps
 2. 命令行输入 `apt-get update`
 3. 命令行输入 `apt-get install tmux` (安装tmux)
