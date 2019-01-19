@@ -7,4 +7,4 @@ It is a tracker-like plugin. Your zeronet would become a tracker if you change t
 
 2. `disabled-UiPassword`
 
-It is a proteciton plugin for your zeronet in remote PC. You can enter the zeronet only when you input the right password in the protection page if you change the folder name to `UiPassword` and restart zeronet. Also you can specify your password in zeronet.conf file.
+It is a proteciton plugin for your zeronet in remote PC. You can enter the zeronet only when you input the right password in the protection page if you change the folder name to `UiPassword`. Also you can specify your password in zeronet.conf file.
