@@ -1,3 +1,4 @@
+Take the Debian for example.
 1. enter the vps as root user using putty
 2. Run `apt-get update`
 3. Run `apt-get install tmux`
