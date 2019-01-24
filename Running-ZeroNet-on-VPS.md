@@ -2,10 +2,10 @@ Take the Debian for example.
 1. enter the vps as root user using putty
 2. Run `apt-get update`
 3. Run `apt-get install tmux`
-4. Run `apt-get install msgpack-python python-gevent`
+4. Run `tmux new -s zeronet` 
+5. Run `apt-get install msgpack-python python-gevent`
 5. Run `wget https://github.com/HelloZeroNet/ZeroNet/archive/master.tar.gz` 
 6. Run `tar xvpfz master.tar.gz` 
-7. Run `tmux new -s zeronet` 
 8. Run `cd ZeroNet-master/plugins` 
 9. Run `mv disabled-Bootstrapper Bootstrapper` （optional）
 10. Run `mv disabled-UiPassword UiPassword` 
