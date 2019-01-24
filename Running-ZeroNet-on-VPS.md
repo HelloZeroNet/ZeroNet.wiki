@@ -22,5 +22,5 @@ ui_password = password
 
 14. save zeronet.conf（press `Esc` key，input `:wq` then `enter` key）
 15. Run `python2 zeronet.py` 
-16. open  http://`VPS's IP`:8888 ，input `password`
+16. open  http://`VPS's IP`:8888 with the browser in your local PC or mobile ，input `password`
 17. close your putty
