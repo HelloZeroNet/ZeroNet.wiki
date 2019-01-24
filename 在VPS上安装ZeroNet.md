@@ -14,17 +14,13 @@
 13. 文件内容写入(注意空格)（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
 ```
 [global]
-fileserver_port = 6666
-ui_ip = *
+ui_ip = 你VPS的公网IP
 ui_port = 8888
-ui_host = 
- 你VPS的公网IP:8888
- 127.0.0.1:8888
- localhost:8888
- zero
 ui_password = woshimima
 ```
+(随你喜欢改变端口号或密码)
+
 14. 保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
 15. 命令行输入 `python2 zeronet.py` 开启zeronet
-16. 在本地浏览器中打开 http://`你VPS的公网IP`:8888 ，进入密码页面，输入`woshimima`后正式进入。
+16. 在电脑或手机的浏览器中打开 http://`你VPS的公网IP`:8888 ，进入密码页面，输入`woshimima`后正式进入。
 17. 关闭你的putty等ssh软件就行啦。
