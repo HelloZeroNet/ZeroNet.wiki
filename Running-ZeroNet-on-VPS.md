@@ -18,6 +18,7 @@ ui_ip = VPS's IP
 ui_port = 8888
 ui_password = password
 ```
+(Change the value of `ui_port` and `ui_password` as you like)
 14. save zeronet.conf（press `Esc` key，input `:wq` then `enter` key）
 15. Run `python2 zeronet.py` 
 16. open  http://`VPS's IP`:8888 ，input `password`
