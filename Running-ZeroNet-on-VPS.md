@@ -11,17 +11,12 @@ Take the Debian for example.
 10. Run `mv disabled-UiPassword UiPassword` 
 11. Run `cd ..` 
 12. Run `vi zeronet.conf` 
-13. write (notice space)（press `i` key）
+13. write （press `i` key）
 ```
 [global]
 fileserver_port = 6666
-ui_ip = *
+ui_ip = VPS's IP
 ui_port = 8888
-ui_host = 
- VPS's IP:8888
- 127.0.0.1:8888
- localhost:8888
- zero
 ui_password = password
 ```
 14. save zeronet.conf（press `Esc` key，input `:wq` then `enter` key）
