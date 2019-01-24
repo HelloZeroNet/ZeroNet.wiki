@@ -22,5 +22,8 @@ ui_password = woshimima
 
 14. 保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
 15. 命令行输入 `python2 zeronet.py` 开启zeronet
-16. 在电脑或手机的浏览器中打开 http://`你VPS的公网IP`:8888 ，进入密码页面，输入`woshimima`后正式进入。
+16. 在电脑或手机的浏览器中打开 `http://你VPS的公网IP:8888` ，进入密码页面，输入`woshimima`后正式进入。
+
+（如果是ipv6地址，请用 `http://[你VPS的公网IP]:8888` 格式）
+
 17. 关闭你的putty等ssh软件就行啦。
