@@ -14,7 +14,6 @@ Take the Debian for example.
 13. write （press `i` key）
 ```
 [global]
-fileserver_port = 6666
 ui_ip = VPS's IP
 ui_port = 8888
 ui_password = password
