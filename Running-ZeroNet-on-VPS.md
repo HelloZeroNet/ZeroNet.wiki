@@ -24,3 +24,5 @@ ui_password = password
 15. Run `python2 zeronet.py` 
 16. open  http://`VPS's IP`:8888 with the browser in your local PC or mobile ，input `password`
 17. close your putty
+
+(If you want to make your zeronet as a proxy, you can enable the `multiuser` plugin located in `ZeroNet-master/plugins` by running `mv disabled-Multiuser Multiuser`. If your zeronet enables that plugin, you lose the full control of your zeronet, which means you cannot make some critical changes in that zeronet through browser.)
