@@ -5,4 +5,4 @@ Read ZeroNet docs at:
  - ZeroNet mirror: http://127.0.0.1:43110/1DocsYf2tZVVMEMJFHiDsppmFicZCWkVv1/
 
 Useful resources:
- - Chinese version of The truth of ZeroNet: http://127.0.0.1:43110/1DocZhy99FDWnAQLaVFbs8ZrZddnaSgK3f/
+ - Chinese version of The truth about ZeroNet: http://127.0.0.1:43110/1DocZhy99FDWnAQLaVFbs8ZrZddnaSgK3f/
