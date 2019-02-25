@@ -25,4 +25,4 @@ ui_password = password
 16. open  http://`VPS's IP`:8888 with the browser in your local PC or mobile ，input `password`
 17. close your putty
 
-(If you want to make your zeronet as a proxy, you can enable the `Multiuser` plugin located in `ZeroNet-master/plugins` by running `mv disabled-Multiuser Multiuser`. If your zeronet enables that plugin, you lose the full control of your zeronet, which means you cannot make some critical changes in that zeronet through browser. Also you should disable the `UiPassword` plugin and delete the corresponding content `ui_password = password` in zeronet.conf, if you want to your zeronet as a publi proxy.)
+(If you want to make your zeronet as a proxy, you can enable the `Multiuser` plugin located in `ZeroNet-master/plugins` by running `mv disabled-Multiuser Multiuser`. If your zeronet enables that plugin, you lose the full control of your zeronet, which means you cannot make some critical changes in that zeronet through browser. Also you should disable the `UiPassword` plugin and delete the corresponding content `ui_password = password` in zeronet.conf, if you want to your zeronet as a public proxy.)
