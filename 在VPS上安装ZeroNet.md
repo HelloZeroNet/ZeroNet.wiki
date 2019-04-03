@@ -14,7 +14,7 @@
 13. 文件内容写入(注意空格)（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
 ```
 [global]
-ui_ip = 你VPS的公网IP
+ui_ip = 0.0.0.0
 ui_port = 8888
 ui_password = woshimima
 ```
