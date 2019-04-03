@@ -14,7 +14,7 @@ Take the Debian for example.
 13. write （press `i` key）
 ```
 [global]
-ui_ip = VPS's IP
+ui_ip = 0.0.0.0
 ui_port = 8888
 ui_password = password
 ```
