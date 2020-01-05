@@ -1,4 +1,27 @@
 以Debian系统举例，其他系统可以用类似思路来安装。
+(0.7.x版, python3)
+1. 命令行输入：
+`apt-get update && apt-get install tmux && tmux new -s zeronet`
+
+2. 命令行输入：
+`wget https://github.com/HelloZeroNet/ZeroNet/archive/py3/ZeroNet-py3.tar.gz && tar xvpfz ZeroNet-py3.tar.gz && cd ZeroNet-py3 && apt-get install python3-pip &&  python3 -m pip install -r requirements.txt && vi zeronet.conf`
+
+3. 文件内容写入(注意空格)（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
+```
+[global]
+ui_ip = 0.0.0.0
+ui_port = 8888
+```
+(随你喜欢改变端口号)
+保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
+
+4. 命令行输入：`python3 zeronet.py` 开启zeronet
+
+5. 在电脑或手机的浏览器中打开 `http://你VPS的公网IP:8888` 
+
+***
+
+(0.6.5版， python2)
 1. 通过putty等工具以root用户进入vps
 2. 命令行输入 `apt-get update`
 3. 命令行输入 `apt-get install tmux` (安装tmux)
