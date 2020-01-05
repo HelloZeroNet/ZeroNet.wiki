@@ -4,7 +4,7 @@
 3. 命令行输入 `apt-get install tmux` (安装tmux)
 4. 命令行输入 `tmux new -s zeronet` （开启新的tmux会话，在会话中执行下面的命令）
 5. 命令行输入 `apt-get install msgpack-python python-gevent` （安装zeronet所需插件）
-6. 命令行输入 `wget https://github.com/HelloZeroNet/ZeroNet/archive/master.tar.gz` （下载最新的zeronet包）
+6. 命令行输入 `wget https://github.com/HelloZeroNet/ZeroNet/archive/master.tar.gz` （下载0.6.5版本的zeronet包）
 7. 命令行输入 `tar xvpfz master.tar.gz` （解压）
 8. 命令行输入 `cd ZeroNet-master/plugins` （定位到zeronet的插件文件夹）
 9. 命令行输入 `mv disabled-Bootstrapper Bootstrapper` （开启zero协议的tracker功能-可选）
