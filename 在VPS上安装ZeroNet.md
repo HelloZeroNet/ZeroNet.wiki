@@ -4,25 +4,15 @@
 ***
 
 (0.7.x版, python3)
-1. 命令行输入：
-`apt-get update && apt-get install tmux && tmux new -s zeronet`
+1. 通过putty或winscp等工具以root用户进入VPS
 
-2. 命令行输入：
-`wget https://github.com/HelloZeroNet/ZeroNet/archive/py3/ZeroNet-py3.tar.gz && tar xvpfz ZeroNet-py3.tar.gz && cd ZeroNet-py3 && apt-get install python3-pip &&  python3 -m pip install -r requirements.txt && vi zeronet.conf`
+2. 命令行输入以创建会话session1：
+`apt-get update && apt-get install tmux && tmux new -s session1`
 
-3. 文件内容写入（按下键盘`i`键进入编辑模式，在编辑模式中输入下面内容）
-```
-[global]
-ui_ip = 0.0.0.0
-ui_port = 89
-```
-(随你喜欢改变端口号)
+2. 在新的会话窗口中命令行输入以运行zeronet：
+`wget https://github.com/HelloZeroNet/ZeroNet/archive/py3/ZeroNet-py3.tar.gz && tar xvpfz ZeroNet-py3.tar.gz && cd ZeroNet-py3 && apt-get install python3-pip && python3 -m pip install -r requirements.txt && echo -e "[global]\nui_ip = 0.0.0.0\nui_port = 89" > zeronet.conf && python3 zeronet.py`
 
-4. 保存zeronet.conf并退出（按下`Esc`键退出编辑模式，输入`:wq`实现保存并退出）
-
-5. 命令行输入：`python3 zeronet.py` 开启zeronet
-
-6. 在电脑或手机的浏览器中打开 `http://你VPS的公网IP:89` 
+3. 在电脑或手机的浏览器中打开 `http://你VPS的公网IP:89`  （要改变成其他端口，还需修改2中的`ui_port = 89`）
 
 ***
 
