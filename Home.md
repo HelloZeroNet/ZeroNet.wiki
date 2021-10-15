@@ -7,7 +7,7 @@ Decentralized websites using Bitcoin crypto and the BitTorrent network - [https:
 
 ### Windows
 
- - Download [ZeroNet-py3-win64.zip](https://linkify.me/WNrlMWO) (18MB)
+ - Download [ZeroNet-py3-win64.zip](https://linkify.me/Y9vIpFq) (18MB)
  - Unpack anywhere
  - Run `ZeroNet.exe`
  
