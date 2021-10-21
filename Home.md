@@ -1,13 +1,13 @@
 # ZeroNet [![Build Status](https://travis-ci.org/HelloZeroNet/ZeroNet.svg?branch=py3)](https://travis-ci.org/HelloZeroNet/ZeroNet) [![Documentation](https://img.shields.io/badge/docs-faq-brightgreen.svg)](https://zeronet.io/docs/faq/) [![Help](https://img.shields.io/badge/keep_this_project_alive-donate-yellow.svg)](https://zeronet.io/docs/help_zeronet/donate/) ![tests](https://github.com/HelloZeroNet/ZeroNet/workflows/tests/badge.svg) [![Docker Pulls](https://img.shields.io/docker/pulls/nofish/zeronet)](https://hub.docker.com/r/nofish/zeronet)
 
-Decentralized websites using Bitcoin crypto and the BitTorrent network - [https://zeronet.io](https://linkify.me/tZ3UOXT) / [onion](http://zeronet34m3r5ngdu54uj57dcafpgdjhxsgq5kla5con4qvcmfzpvhad.onion)
+Decentralized websites using Bitcoin crypto and the BitTorrent network - [https://zeronet.io](https://zeronet.io) / [onion](http://zeronet34m3r5ngdu54uj57dcafpgdjhxsgq5kla5con4qvcmfzpvhad.onion)
 
 
 ## How to join
 
 ### Windows
 
- - Download [ZeroNet-py3-win64.exe](https://linkify.me/DW1USnl) (2.3MB)
+ - Download [ZeroNet-py3-win64.exe](https://github.com/HelloZeroNet/ZeroNet-win/archive/dist-win64/ZeroNet-py3-win64.zip) (2.3MB)
  - Unpack anywhere
  - Run `ZeroNet.exe`
  
